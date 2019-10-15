@@ -1,4 +1,4 @@
-* code： https://github.com/allem40306/Codebook/blob/master/Graph/dijkstra.cpp
+* code： https://github.com/allem40306/Codebook/blob/master/Graph/Dijkstra.cpp
 * Usage
 ```
 Usage
