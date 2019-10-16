@@ -1,7 +1,6 @@
 * code： https://github.com/allem40306/Codebook/blob/master/Graph/Dijkstra.cpp
 * Usage
 ```
-Usage
 Dijkstra dijkstra; // declare
 dijkstra.init();
 dijsktra.addEdge(int from, int to, int w); // add a directional Edge
