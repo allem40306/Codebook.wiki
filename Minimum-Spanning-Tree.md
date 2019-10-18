@@ -1,4 +1,4 @@
-code：
+code：https://github.com/allem40306/Codebook/blob/master/Graph/MST.cpp
 
 Test Problem： UVa 908
 ```cpp
